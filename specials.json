@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T16:00+00:00",
+"updated": "2026-12-01T09:03+00:00",
 "source": "Woolworths VIC weekly catalogue (via SaleFinder)",
 "catalogues": [
 {
@@ -1179,7 +1179,7 @@
 },
 {
 "name": "Australian Thawed Jumbo Green Tiger Prawns",
-"price": 28.0,
+"price": 25.0,
 "unit": "per kg",
 "was": 38.0,
 "cat": "food-and-beverage/groceries/seafood"
@@ -1403,7 +1403,7 @@
 },
 {
 "name": "Hans Twiggy Sticks 500g",
-"price": 11.5,
+"price": 11.0,
 "unit": "each",
 "was": 16.0,
 "cat": "food-and-beverage/groceries/deli-and-chilled"
@@ -1837,7 +1837,7 @@
 },
 {
 "name": "Australian White or Yellow Nectarines",
-"price": 4.5,
+"price": 3.9,
 "unit": "per kg",
 "was": null,
 "cat": "food-and-beverage/groceries/fruit-and-vegetables"
