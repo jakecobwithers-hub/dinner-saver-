@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T15:43+00:00",
+"updated": "2026-12-05T01:59+00:00",
 "source": "Woolworths VIC weekly catalogue (via SaleFinder)",
 "catalogues": [
 {
@@ -441,16 +441,16 @@
 },
 {
 "name": "Woolworths Australian Baked Fruit Mince Pies Pk 6",
-"price": 6.25,
+"price": 5.5,
 "unit": "each",
-"was": null,
+"was": 6.25,
 "cat": "food-and-beverage/groceries/biscuits-and-snacks"
 },
 {
 "name": "Woolworths Australian Baked Mixed Berry Pies Pk 6",
-"price": 6.25,
+"price": 5.5,
 "unit": "each",
-"was": null,
+"was": 6.25,
 "cat": "food-and-beverage/groceries/biscuits-and-snacks"
 },
 {
@@ -612,9 +612,9 @@
 },
 {
 "name": "Cadbury Roses Tin 485g",
-"price": 15.0,
+"price": 13.5,
 "unit": "each",
-"was": null,
+"was": 15.0,
 "cat": "food-and-beverage/confectionery"
 },
 {
