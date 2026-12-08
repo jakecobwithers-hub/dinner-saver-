@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T16:00+00:00",
+"updated": "2026-12-08T06:32+00:00",
 "source": "Woolworths VIC weekly catalogue (via SaleFinder)",
 "catalogues": [
 {
@@ -1546,7 +1546,7 @@
 "cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
-"name": "Four’N Twenty Party Pie or Sausage Roll 450-560g Pk 12",
+"name": "Four’N Twenty Party Pie or Sausage Roll 500-600g Pk 12",
 "price": 6.0,
 "unit": "each",
 "was": 7.9,
@@ -1715,8 +1715,8 @@
 "cat": "food-and-beverage/confectionery"
 },
 {
-"name": "Toblerone Pralines 176-180g",
-"price": 10.0,
+"name": "Toblerone Biscoff Pralines 176g",
+"price": 9.0,
 "unit": "each",
 "was": 20.0,
 "cat": "food-and-beverage/confectionery"
@@ -1751,7 +1751,7 @@
 },
 {
 "name": "Cadbury Bon Bons 70-78g",
-"price": 5.0,
+"price": 4.5,
 "unit": "each",
 "was": 7.5,
 "cat": "food-and-beverage/confectionery"
