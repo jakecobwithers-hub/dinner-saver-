@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T18:16+00:00",
+"updated": "2026-12-10T08:29+00:00",
 "source": "Woolworths VIC weekly catalogue (via SaleFinder)",
 "catalogues": [
 {
@@ -96,7 +96,7 @@
 "price": 4.5,
 "unit": "each",
 "was": 7.5,
-"cat": "food-and-beverage/groceries/canned-and-packet-food"
+"cat": "food-and-beverage/groceries/frozen-food"
 },
 {
 "name": "Maille Mustard 210-215g",
@@ -131,7 +131,7 @@
 "price": 16.0,
 "unit": "each",
 "was": 19.5,
-"cat": "food-and-beverage/groceries/meat"
+"cat": "food-and-beverage/groceries/frozen-food"
 },
 {
 "name": "Australian Beef Bolar Blade Roast",
@@ -173,28 +173,28 @@
 "price": 7.9,
 "unit": "per kg",
 "was": null,
-"cat": "food-and-beverage/groceries/meat"
+"cat": "food-and-beverage/groceries/frozen-food"
 },
 {
 "name": "Ingham’s Turkey Breast Roast with Spiced Apple & Cranberry Stuffing 1 kg",
 "price": 22.0,
 "unit": "each",
 "was": null,
-"cat": "food-and-beverage/groceries/meat"
+"cat": "food-and-beverage/groceries/frozen-food"
 },
 {
 "name": "Ingham’s Frozen Turkey Easy Carve Buffe",
 "price": 10.5,
 "unit": "per kg",
 "was": null,
-"cat": "food-and-beverage/groceries/meat"
+"cat": "food-and-beverage/groceries/frozen-food"
 },
 {
 "name": "Ingham’s Three Bird Roast 1.5 kg",
 "price": 35.0,
 "unit": "each",
 "was": null,
-"cat": "food-and-beverage/groceries/meat"
+"cat": "food-and-beverage/groceries/frozen-food"
 },
 {
 "name": "Woolworths Oven Roast Turkey Cooked On The Bone",
@@ -215,7 +215,7 @@
 "price": 3.8,
 "unit": "each",
 "was": 4.2,
-"cat": "food-and-beverage/groceries/condiments"
+"cat": "food-and-beverage/groceries/cooking-seasoning-and-gravy"
 },
 {
 "name": "Australian Fresh Whole Plain RSPCA Approved Chicken",
@@ -339,7 +339,7 @@
 "price": 5.0,
 "unit": "each",
 "was": null,
-"cat": "food-and-beverage/groceries/desserts",
+"cat": "food-and-beverage/groceries/bakery",
 "low": true
 },
 {
@@ -347,7 +347,7 @@
 "price": 7.0,
 "unit": "each",
 "was": null,
-"cat": "food-and-beverage/groceries/desserts",
+"cat": "food-and-beverage/groceries/bakery",
 "low": true
 },
 {
@@ -434,7 +434,7 @@
 "price": 6.0,
 "unit": "each",
 "was": 7.9,
-"cat": "food-and-beverage/groceries/canned-and-packet-food"
+"cat": "food-and-beverage/groceries/frozen-food"
 },
 {
 "name": "Temptation Bakeries Petite Quiche 200g Pk 12",
@@ -448,14 +448,14 @@
 "price": 6.2,
 "unit": "each",
 "was": 7.8,
-"cat": "food-and-beverage/groceries/canned-and-packet-food"
+"cat": "food-and-beverage/groceries/frozen-food"
 },
 {
 "name": "Woolworths Frozen Asian Selection 720g Pk 24",
 "price": 6.5,
 "unit": "each",
 "was": null,
-"cat": "food-and-beverage/groceries/canned-and-packet-food",
+"cat": "food-and-beverage/groceries/frozen-food",
 "low": true
 },
 {
@@ -635,7 +635,7 @@
 },
 {
 "name": "Cadbury Bon Bons 70-78g",
-"price": 4.5,
+"price": 5.0,
 "unit": "each",
 "was": 7.5,
 "cat": "food-and-beverage/confectionery"
@@ -687,14 +687,14 @@
 "price": 4.0,
 "unit": "each",
 "was": 5.6,
-"cat": "food-and-beverage/groceries/health-and-wellbeing"
+"cat": "food-and-beverage/groceries/toiletries"
 },
 {
 "name": "TRESemmé Shampoo or Conditioner 940ml",
 "price": 10.0,
 "unit": "each",
 "was": 18.5,
-"cat": "food-and-beverage/groceries/beauty"
+"cat": "food-and-beverage/groceries/toiletries"
 },
 {
 "name": "Woolworths Australian RSPCA Approved Chicken Roasting Portions Italian Style",
@@ -1090,7 +1090,7 @@
 "price": 5.5,
 "unit": "each",
 "was": 6.0,
-"cat": "food-and-beverage/groceries/canned-and-packet-food"
+"cat": "food-and-beverage/groceries/frozen-food"
 },
 {
 "name": "Bega Block, Grated or Sliced Cheese 500g",
@@ -1104,7 +1104,7 @@
 "price": 10.5,
 "unit": "each",
 "was": 13.5,
-"cat": "food-and-beverage/groceries/canned-and-packet-food"
+"cat": "food-and-beverage/groceries/frozen-food"
 }
 ]
 }
