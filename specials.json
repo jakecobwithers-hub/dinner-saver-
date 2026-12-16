@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T14:46+00:00",
+"updated": "2026-12-16T08:58+00:00",
 "source": "Woolworths VIC weekly catalogue (via SaleFinder)",
 "catalogues": [
 {
@@ -304,63 +304,6 @@
 "unit": "each",
 "was": 5.5,
 "cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Family Favourites Platter",
-"price": 35.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Platter For Two",
-"price": 20.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Mediterranean Delight Platter",
-"price": 45.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Bread Roll Varieties Pk 6",
-"price": 3.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/bakery",
-"low": true
-},
-{
-"name": "Woolworths Prepacked Salad Varieties 800g",
-"price": 6.0,
-"unit": "each",
-"was": 6.3,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Woolworths Australian Mad Mex Chilli & Lime Hot Roast Chicken with RSPCA Approved Chicken",
-"price": 14.5,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Birch & Waite Salad Dressing Varieties 250ml",
-"price": 5.5,
-"unit": "each",
-"was": 6.2,
-"cat": "food-and-beverage/groceries/condiments"
-},
-{
-"name": "Woolworths Beetroot & Fetta Salad Kit 270g Pack",
-"price": 5.9,
-"unit": "each",
-"was": 6.5,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
 },
 {
 "name": "Bulla Creamy Classics Ice Cream Tub 2 Litre",
@@ -1111,6 +1054,62 @@
 "unit": "each",
 "was": 3.5,
 "cat": "food-and-beverage/groceries/biscuits-and-snacks"
+},
+{
+"name": "Thins Potato Chips 175g",
+"price": 2.5,
+"unit": "each",
+"was": 5.0,
+"cat": "food-and-beverage/groceries/biscuits-and-snacks"
+},
+{
+"name": "Pepsi, Solo, Mountain Dew or Schweppes Lemonade Soft Drink Varieties 10 x 375ml",
+"price": 10.0,
+"unit": "each",
+"was": 20.0,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Coca-Cola or Sprite Soft Drink Varieties 12 x 300ml",
+"price": 12.0,
+"unit": "each",
+"was": 24.0,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Liquid Ears True Wireless Stem Style Earphones",
+"price": 25.0,
+"unit": "each",
+"was": 50.0,
+"cat": "food-and-beverage/groceries/stationery-and-media"
+},
+{
+"name": "Energizer Max AA or AAA Batteries Pk 16",
+"price": 14.25,
+"unit": "each",
+"was": 28.5,
+"cat": "food-and-beverage/groceries/stationery-and-media"
+},
+{
+"name": "Willow Cooler 25 Litre",
+"price": 23.5,
+"unit": "each",
+"was": 47.0,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
+},
+{
+"name": "Armada Foil Trays Large Pk 2",
+"price": 4.8,
+"unit": "each",
+"was": 6.0,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
+},
+{
+"name": "Grillworx Push Button Lighter Pk 1",
+"price": 4.35,
+"unit": "each",
+"was": 8.7,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
 }
 ]
 }
