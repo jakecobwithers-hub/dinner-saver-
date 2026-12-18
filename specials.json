@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T01:00+00:00",
+"updated": "2026-12-18T22:59+00:00",
 "source": "Woolworths VIC weekly catalogue (via SaleFinder)",
 "catalogues": [
 {
@@ -413,16 +413,16 @@
 },
 {
 "name": "Country Chef Handmade Rustic Pavlova",
-"price": 13.0,
+"price": 10.4,
 "unit": "each",
-"was": null,
+"was": 13.0,
 "cat": "food-and-beverage/groceries/bakery"
 },
 {
 "name": "Gold Pavlova Wreath Atherton Tablelands Vanilla",
-"price": 18.0,
+"price": 14.4,
 "unit": "each",
-"was": null,
+"was": 18.0,
 "cat": "food-and-beverage/groceries/desserts"
 },
 {
