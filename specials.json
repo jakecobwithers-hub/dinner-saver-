@@ -1,75 +1,67 @@
 {
-"updated": "2026-12-22T23:55+00:00",
+"updated": "2026-12-30T00:55+00:00",
 "source": "Woolworths VIC weekly catalogue (via SaleFinder)",
 "catalogues": [
 {
-"id": "69569",
-"from": "2026-12-23",
-"to": "2026-12-29",
+"id": "69675",
+"from": "2026-12-30",
+"to": "2027-01-05",
 "items": [
 {
-"name": "Woolworths Half Leg Ham",
-"price": 8.0,
-"unit": "per kg",
-"was": null,
+"name": "Australian Beef Porterhouse Steak & Butter 400g",
+"price": 16.0,
+"unit": "each",
+"was": 18.0,
 "cat": "food-and-beverage/groceries/meat"
 },
 {
-"name": "Woolworths Fresh Whole RSPCA Approved Turkey",
-"price": 9.0,
-"unit": "per kg",
-"was": null,
-"cat": "food-and-beverage/groceries/meat"
-},
-{
-"name": "Australian Fresh Cooked Tiger PrawnsΔ",
-"price": 29.0,
-"unit": "per kg",
-"was": 38.0,
-"cat": "food-and-beverage/groceries/seafood"
-},
-{
-"name": "Australian Cherries",
-"price": 15.0,
-"unit": "per kg",
-"was": null,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Woolworths Large Pavlova Base 500g",
-"price": 7.0,
+"name": "CC’s Corn Chips 175g",
+"price": 2.5,
 "unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/desserts",
-"low": true
+"was": 5.0,
+"cat": "food-and-beverage/groceries/biscuits-and-snacks"
 },
 {
-"name": "Coca-Cola, Sprite or Fanta Soft Drink Varieties 1.25 Litre",
-"price": 2.25,
+"name": "Cocobella Coconut Water 1 Litre",
+"price": 2.75,
 "unit": "each",
-"was": 4.5,
+"was": 5.5,
 "cat": "food-and-beverage/groceries/drinks"
 },
 {
-"name": "Lindt Lindor Cornet 268-272g",
-"price": 15.0,
+"name": "Castello Brie 200g",
+"price": 5.0,
 "unit": "each",
-"was": 30.0,
-"cat": "food-and-beverage/confectionery"
+"was": 10.0,
+"cat": "food-and-beverage/groceries/dairy"
 },
 {
-"name": "Australian Loose Sweet Corn, Carrots 1 kg Pack or Continental Cucumber",
-"price": 0.99,
+"name": "Australian Blackberries 125g Punnet",
+"price": 3.0,
 "unit": "each",
 "was": null,
 "cat": "food-and-beverage/groceries/fruit-and-vegetables"
 },
 {
-"name": "Arnott’s Shapes Crackers 160-190g",
-"price": 2.0,
+"name": "Schweppes Mixers or Soda Water 4 x 300ml",
+"price": 4.0,
 "unit": "each",
-"was": 4.0,
-"cat": "food-and-beverage/groceries/biscuits-and-snacks"
+"was": 8.0,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Rexona Advanced 72H Aerosol Antiperspirant Deodorant 220ml",
+"price": 5.5,
+"unit": "each",
+"was": 11.0,
+"cat": "food-and-beverage/groceries/beauty"
+},
+{
+"name": "Primo Middle Bacon 750g",
+"price": 8.4,
+"unit": "each",
+"was": 16.8,
+"cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
 "name": "Pepsi, Solo, Mountain Dew or Schweppes Lemonade Soft Drink Varieties 10 x 375ml",
@@ -79,537 +71,60 @@
 "cat": "food-and-beverage/groceries/drinks"
 },
 {
-"name": "Cadbury Favourites 686-700g",
-"price": 15.0,
-"unit": "each",
-"was": 30.0,
-"cat": "food-and-beverage/confectionery"
-},
-{
-"name": "Woolworths Gold Australian Fresh RSPCA Approved Chicken Crown Roast with Almond & Sage Stuffing Finished with Honey, Garlic & Thyme Glaze",
-"price": 26.0,
-"unit": "per kg",
-"was": null,
-"cat": "food-and-beverage/groceries/meat"
-},
-{
-"name": "Woolworths Gold Turducken, Bacon Wrapped with Traditional Christmas Pudding Stuffing",
-"price": 33.0,
-"unit": "per kg",
-"was": null,
-"cat": "food-and-beverage/groceries/meat"
-},
-{
-"name": "Woolworths Gold Bacon Wrapped Turkey Roast with Sourdough, Brie & Native Thyme Stuffing with Apple Cider Glaze",
-"price": 34.5,
-"unit": "per kg",
-"was": null,
-"cat": "food-and-beverage/groceries/meat"
-},
-{
-"name": "Gravox Instant Gravy 120-140g",
-"price": 3.6,
-"unit": "each",
-"was": 5.2,
-"cat": "food-and-beverage/groceries/cooking-seasoning-and-gravy"
-},
-{
-"name": "Woolworths Essentials Olive Oil 1 Litre",
-"price": 9.5,
-"unit": "each",
-"was": 10.0,
-"cat": "food-and-beverage/groceries/cooking-seasoning-and-gravy"
-},
-{
-"name": "Potato Utopia Duck Fat Roast Potatoes 600g",
-"price": 5.5,
-"unit": "each",
-"was": 6.7,
-"cat": "food-and-beverage/groceries/frozen-food"
-},
-{
-"name": "Australian Pork Leg Boneless Roast",
+"name": "Dettol Multipurpose Wipes Pk 100",
 "price": 6.5,
-"unit": "per kg",
-"was": 9.9,
-"cat": "food-and-beverage/groceries/meat"
-},
-{
-"name": "Australian Pork Loin Boneless Roast",
-"price": 10.9,
-"unit": "per kg",
+"unit": "each",
 "was": 13.0,
-"cat": "food-and-beverage/groceries/meat"
+"cat": "food-and-beverage/groceries/household-cleaning"
 },
 {
-"name": "Australian Pork Belly Roast",
-"price": 14.0,
-"unit": "per kg",
-"was": 18.0,
-"cat": "food-and-beverage/groceries/meat"
-},
-{
-"name": "Luv-a-Duck Fresh Whole Duck 2.1 kg",
-"price": 20.0,
-"unit": "each",
-"was": 26.0,
-"cat": "food-and-beverage/groceries/meat"
-},
-{
-"name": "Australian Fresh Whole Plain RSPCA Approved Chicken",
-"price": 4.3,
-"unit": "per kg",
-"was": 4.5,
-"cat": "food-and-beverage/groceries/meat"
-},
-{
-"name": "Thawed Lobster Tails",
-"price": 10.0,
-"unit": "each",
-"was": 12.0,
-"cat": "food-and-beverage/groceries/seafood"
-},
-{
-"name": "Australian Thawed Large Green Banana Prawns",
-"price": 18.0,
-"unit": "per kg",
-"was": 22.0,
-"cat": "food-and-beverage/groceries/seafood"
-},
-{
-"name": "Birch & Waite Seafood Sauce Creamy Cocktail 250ml",
-"price": 4.75,
-"unit": "each",
-"was": 5.5,
-"cat": "food-and-beverage/groceries/condiments"
-},
-{
-"name": "Australian Thawed Extra Large Cooked Tiger Prawns",
-"price": 28.0,
-"unit": "per kg",
-"was": 39.0,
-"cat": "food-and-beverage/groceries/seafood"
-},
-{
-"name": "Ocean Blue Smoked Salmon 300g",
-"price": 15.0,
-"unit": "each",
-"was": 19.0,
-"cat": "food-and-beverage/groceries/seafood"
-},
-{
-"name": "Australian Fresh Dozen Sydney Rock Oysters",
-"price": 19.0,
-"unit": "each",
-"was": 21.0,
-"cat": "food-and-beverage/groceries/seafood"
-},
-{
-"name": "Tasmanian Heritage Brie or Camembert 200g",
-"price": 6.0,
-"unit": "each",
-"was": 12.5,
-"cat": "food-and-beverage/groceries/dairy"
-},
-{
-"name": "Tibaldi Ham off the Bone 500g",
-"price": 13.7,
-"unit": "each",
-"was": 16.0,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Hans Twiggy Sticks 500g",
-"price": 11.0,
-"unit": "each",
-"was": 16.0,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Chris’ Homestyle Dips 180-200g",
-"price": 3.75,
-"unit": "each",
-"was": 5.0,
-"cat": "food-and-beverage/groceries/condiments",
-"deal": "2 for $7.50"
-},
-{
-"name": "Don Salami Varieties 200g",
-"price": 7.0,
-"unit": "each",
-"was": 8.5,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Crusty Baguette Varieties",
-"price": 1.9,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/bakery",
-"low": true
-},
-{
-"name": "Don Kabana Continental",
-"price": 20.0,
-"unit": "per kg",
-"was": 22.5,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Bertocchi Premium Boneless Leg Ham – Sliced or Shaved",
-"price": 27.0,
-"unit": "per kg",
-"was": 35.0,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
-},
-{
-"name": "Woolworths Thickened Cream 600ml",
-"price": 5.2,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/dairy",
-"low": true
-},
-{
-"name": "Australian Strawberries 250g Punnet",
-"price": 2.5,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Pauls Vanilla Custard 600g",
-"price": 4.5,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/dairy"
-},
-{
-"name": "Pauls Vanilla Custard 1 kg",
-"price": 5.5,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/dairy"
-},
-{
-"name": "Messina Custard 550g",
-"price": 6.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/dairy"
-},
-{
-"name": "Woolworths Mudcake Chocolate Decorated",
-"price": 9.0,
-"unit": "each",
-"was": 10.0,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Woolworths Indulgent Mini Dessert Selection Pk 20",
+"name": "Red Bull Energy Drink 12 x 250ml",
 "price": 22.0,
 "unit": "each",
-"was": 24.0,
-"cat": "food-and-beverage/groceries/bakery"
+"was": 25.0,
+"cat": "food-and-beverage/groceries/drinks"
 },
 {
-"name": "Woolworths Hand Finished Multi Flavoured Cake Selection 1.2 kg",
-"price": 30.0,
-"unit": "each",
-"was": 32.0,
-"cat": "food-and-beverage/groceries/desserts"
-},
-{
-"name": "Butter Croissant Pk 10",
-"price": 8.9,
-"unit": "each",
-"was": 9.9,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Golden Crumpet Rounds PK 6",
-"price": 2.6,
-"unit": "each",
-"was": 5.2,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Tacosé Mini Dessert Tacos 80g Pk 6",
-"price": 12.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Mr. Pitta Pitta Bread 550g Pk 5",
-"price": 3.7,
-"unit": "each",
-"was": 4.2,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Tip Top Raisin Toast 500-575g",
-"price": 4.9,
-"unit": "each",
-"was": 5.9,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Woolworths Meringue Nests Pk 8",
-"price": 5.65,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/bakery",
-"low": true
-},
-{
-"name": "Toscano Limoncello or Tiramisu Dessert Pots Varieties 140-150g Pk 2",
-"price": 6.2,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/bakery",
-"low": true
-},
-{
-"name": "Maltesers or Celebrations Gift Box 290-360g",
-"price": 7.75,
-"unit": "each",
-"was": 15.5,
-"cat": "food-and-beverage/confectionery"
-},
-{
-"name": "Toblerone 340-360g",
+"name": "Woolworths Marinated Kebab Varieties with RSPCA Approved Chicken 750g Pk 12",
 "price": 10.0,
-"unit": "each",
-"was": 20.0,
-"cat": "food-and-beverage/confectionery"
-},
-{
-"name": "Ferrero Rocher 200g Pk 16",
-"price": 10.5,
-"unit": "each",
-"was": 19.0,
-"cat": "food-and-beverage/confectionery"
-},
-{
-"name": "Cadbury Roses or Dairy Milk Tin 430-485g",
-"price": 12.5,
-"unit": "each",
-"was": 15.0,
-"cat": "food-and-beverage/confectionery"
-},
-{
-"name": "Cadbury Chocolate Coated Fruit or Nut Varieties 245-285g",
-"price": 6.0,
-"unit": "each",
-"was": 10.0,
-"cat": "food-and-beverage/confectionery"
-},
-{
-"name": "Ferrero Collection 172g Pk 15",
-"price": 10.5,
-"unit": "each",
-"was": 19.0,
-"cat": "food-and-beverage/confectionery"
-},
-{
-"name": "Coca-Cola Classic, Zero Sugar or Diet Soft Drink Varieties 1.25 Litre",
-"price": 2.25,
-"unit": "each",
-"was": 4.5,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Coca-Cola Classic, Diet or Zero Sugar Soft Drink Varieties 30 x 375ml",
-"price": 32.0,
-"unit": "each",
-"was": 40.0,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Australian Premium Cherries 1 kg Pack",
-"price": 27.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Australian Calypso® Mangoes",
-"price": 2.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Australian Red Seedless Grapes",
-"price": 7.5,
-"unit": "per kg",
-"was": null,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Australian Truss Tomatoes",
-"price": 3.9,
-"unit": "per kg",
-"was": null,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Australian Qukes® Baby Cucumbers 250g Pack",
-"price": 3.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Australian Roasting Potatoes 1.5kg Pack",
-"price": 5.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Australian Sweet Solanato® Tomatoes 200g Punnet",
-"price": 3.0,
-"unit": "each",
-"was": 4.0,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Woolworths Gourmet Leaf Mix 120g Pack",
-"price": 2.9,
-"unit": "each",
-"was": 3.3,
-"cat": "food-and-beverage/groceries/fruit-and-vegetables"
-},
-{
-"name": "Connoisseur Ice Cream Tub 1 Litre",
-"price": 7.8,
-"unit": "each",
-"was": 13.0,
-"cat": "food-and-beverage/groceries/frozen-food"
-},
-{
-"name": "Peters Drumstick Ice Cream 475-490ml Pk 4-6",
-"price": 6.9,
-"unit": "each",
-"was": 9.9,
-"cat": "food-and-beverage/groceries/frozen-food"
-},
-{
-"name": "Peters Frosty Fruits 420-600ml Pk 6-8",
-"price": 6.0,
-"unit": "each",
-"was": 9.0,
-"cat": "food-and-beverage/groceries/frozen-food"
-},
-{
-"name": "Connoisseur Ice Cream Sticks 320-400ml Pk 4-6",
-"price": 7.9,
 "unit": "each",
 "was": 12.0,
-"cat": "food-and-beverage/groceries/frozen-food"
-},
-{
-"name": "Streets Solero Mini Sticks 300ml Pk 6",
-"price": 6.0,
-"unit": "each",
-"was": 8.0,
-"cat": "food-and-beverage/groceries/frozen-food"
-},
-{
-"name": "Streets Bluey Mixed Berry 360ml Pk 6",
-"price": 6.9,
-"unit": "each",
-"was": 9.0,
-"cat": "food-and-beverage/groceries/frozen-food"
-},
-{
-"name": "Streets Cyclone, Calippo or Calippo+ Energy 525-680ml Pk 5-10",
-"price": 6.9,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/frozen-food"
-},
-{
-"name": "Crusty Cob Loaf Varieties",
-"price": 3.4,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/bakery",
-"low": true
-},
-{
-"name": "Tip Top English Muffin Varieties Pk 6",
-"price": 3.4,
-"unit": "each",
-"was": 6.8,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Woolworths Sponge Rollettes Varieties 250g Pk 6 or Sponge Jam Roll 400g",
-"price": 3.9,
-"unit": "each",
-"was": 4.15,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Toscano Brioche Burger Buns 200g Pk 4",
-"price": 5.6,
-"unit": "each",
-"was": 7.0,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Toscano Macarons 144g",
-"price": 10.0,
-"unit": "each",
-"was": 11.5,
-"cat": "food-and-beverage/groceries/bakery"
-},
-{
-"name": "Decorated Pavlova with Fresh Cream",
-"price": 12.5,
-"unit": "each",
-"was": 13.8,
-"cat": "food-and-beverage/groceries/desserts"
-},
-{
-"name": "Woolworths All Butter Croissants Pk 3-4",
-"price": 2.6,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/bakery",
-"low": true
-},
-{
-"name": "Menissez Bake At Home Dinner Rolls Pk 6",
-"price": 2.9,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/bakery",
-"low": true
+"cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
 "name": "Woolworths BBQ Marinated Chicken Wing Nibble Varieties with RSPCA Approved Chicken 1 kg",
 "price": 8.5,
 "unit": "each",
 "was": 10.0,
+"cat": "food-and-beverage/groceries/meat"
+},
+{
+"name": "Woolworths Mad Mex Chilli & Lime Hot Roast Chicken with RSPCA Approved Chicken",
+"price": 14.5,
+"unit": "each",
+"was": null,
 "cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
-"name": "Woolworths BBQ Marinated Australian Chicken Breast Steak Varieties with RSPCA Approved Chicken 500g",
+"name": "Woolworths BBQ Marinated Chicken Breast Steak Varieties with RSPCA Approved Chicken 500g",
 "price": 9.0,
 "unit": "each",
 "was": 10.5,
 "cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
-"name": "McCain SuperFries 900g",
-"price": 3.9,
+"name": "Australian Lamb Midloin Chops",
+"price": 26.0,
+"unit": "per kg",
+"was": 34.0,
+"cat": "food-and-beverage/groceries/meat"
+},
+{
+"name": "Australian Corn Cobbettes 425g Pack",
+"price": 4.5,
 "unit": "each",
-"was": 4.3,
-"cat": "food-and-beverage/groceries/frozen-food"
+"was": 5.9,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
 },
 {
 "name": "Woolworths Prepacked Salads 800g",
@@ -619,366 +134,152 @@
 "cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
-"name": "Praise Whole Egg Creamy Mayo 670g",
-"price": 6.5,
-"unit": "each",
-"was": 7.0,
-"cat": "food-and-beverage/groceries/condiments"
-},
-{
-"name": "Woolworths Soft Drink or Mixer Varieties 1.25 Litre",
-"price": 1.0,
-"unit": "each",
-"was": 1.15,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Woolworths Crackers 170-185g",
-"price": 2.0,
-"unit": "each",
-"was": 2.2,
-"cat": "food-and-beverage/groceries/biscuits-and-snacks"
-},
-{
-"name": "Thomas Dux Brie or Camembert 125g",
-"price": 2.7,
-"unit": "each",
-"was": 3.0,
-"cat": "food-and-beverage/groceries/dairy"
-},
-{
-"name": "Bondi Sands Glo & Perfect Instant Bronzer & Gradual Self Tan 150ml or Instant Bronzer 120ml",
-"price": 12.5,
-"unit": "each",
-"was": 25.0,
-"cat": "food-and-beverage/groceries/beauty"
-},
-{
-"name": "The Fox Tan Rapid Sun Tanning Mist or Elixir 120ml",
-"price": 12.0,
-"unit": "each",
-"was": 24.0,
-"cat": "food-and-beverage/groceries/beauty"
-},
-{
-"name": "Neutrogena SPF 50 Ultra Sheer Face Sunscreen Lotion 88ml",
-"price": 11.0,
-"unit": "each",
-"was": 22.0,
-"cat": "food-and-beverage/groceries/beauty"
-},
-{
-"name": "Game Face Pro SPF50 Organic Sunscreen 100g",
-"price": 12.5,
-"unit": "each",
-"was": 25.0,
-"cat": "food-and-beverage/groceries/beauty"
-},
-{
-"name": "Cancer Council SPF 50+ Kids Sunscreen Tube 110ml",
-"price": 7.5,
-"unit": "each",
-"was": 15.0,
-"cat": "food-and-beverage/groceries/beauty"
-},
-{
-"name": "Handee Ultra Paper Towel Pk 6",
-"price": 6.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/papergoods-wraps-and-bags",
-"low": true
-},
-{
-"name": "Energizer Max AA & AAA Batteries Pk 16",
-"price": 14.25,
-"unit": "each",
-"was": 28.5,
-"cat": "food-and-beverage/groceries/stationery-and-media"
-},
-{
-"name": "Armada Foil BBQ Trays Medium Pk 3",
-"price": 4.0,
-"unit": "each",
-"was": 5.0,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Grillworx Push Button Lighter Pk 1 – Assorted",
-"price": 4.35,
-"unit": "each",
-"was": 8.7,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "New Years Eve Party Kit Pk 26",
-"price": 12.5,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Headband Cheers or 2027",
-"price": 6.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Bedazzled Glasses",
-"price": 6.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Party Poppers Pk 100",
-"price": 5.5,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Party Popper 30cm",
-"price": 6.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Photo Props Set Pk 10",
-"price": 10.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Happy New Year Balloons Pk 12",
-"price": 6.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Happy New Year Banner",
-"price": 6.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Bow Tie Black or Gold",
+"name": "Bread Roll Varieties Pk 6",
 "price": 3.0,
 "unit": "each",
 "was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
+"cat": "food-and-beverage/groceries/bakery",
+"low": true
 },
 {
-"name": "New Years Eve Headbands – Assorted",
-"price": 6.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Top Hats Black or Gold",
+"name": "Nu Pure Spring Water 20 x 600ml",
 "price": 9.0,
 "unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Foil Curtain – Gold",
-"price": 12.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Balloons – Assorted",
-"price": 8.5,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Paper Plates Pk 10",
-"price": 4.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Paper Cups Pk 10",
-"price": 4.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Serviettes Pk 20",
-"price": 5.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/home-and-outdoor"
-},
-{
-"name": "Raw C Coconut Water 1 Litre",
-"price": 2.75,
-"unit": "each",
-"was": 5.5,
+"was": 11.5,
 "cat": "food-and-beverage/groceries/drinks"
 },
 {
-"name": "V Energy Drink 4 x 250ml",
-"price": 6.0,
-"unit": "each",
-"was": 12.0,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Pepsi, Solo, Sunkist or Mountain Dew Soft Drink Varieties 1.25 Litre",
-"price": 2.0,
-"unit": "each",
-"was": 4.0,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Lipton Ice Tea 1.5 Litre",
-"price": 2.95,
-"unit": "each",
-"was": 5.9,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Coca-Cola, Sprite or Fanta Soft Drink Varieties 10 x 375ml",
-"price": 11.5,
-"unit": "each",
-"was": 23.0,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Mount Franklin Lightly Sparkling Water Varieties 1.25 Litre",
-"price": 2.0,
-"unit": "each",
-"was": 3.35,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Coca-Cola Classic, Zero Sugar or Diet Soft Drink Varieties 30 x 375ml",
-"price": 32.0,
-"unit": "each",
-"was": 40.0,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Thins Potato Chips 175g",
-"price": 2.5,
-"unit": "each",
-"was": 5.0,
-"cat": "food-and-beverage/groceries/biscuits-and-snacks"
-},
-{
-"name": "Red Rock Deli Potato Chips 165g",
-"price": 3.6,
-"unit": "each",
-"was": 6.0,
-"cat": "food-and-beverage/groceries/biscuits-and-snacks"
-},
-{
-"name": "Nescafé Coffee Sachets Pk 8-10",
-"price": 4.0,
-"unit": "each",
-"was": 8.0,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Moccona Freeze Dried Coffee 400g",
-"price": 26.0,
-"unit": "each",
-"was": 37.5,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Grinders Coffee Beans 1 kg",
-"price": 32.0,
-"unit": "each",
-"was": 46.0,
-"cat": "food-and-beverage/groceries/drinks"
-},
-{
-"name": "Woolworths Marshmallows 150g",
-"price": 1.75,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/confectionery",
-"low": true
-},
-{
-"name": "Walker’s Shortbread Fingers 150g",
-"price": 3.5,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/biscuits-and-snacks",
-"low": true
-},
-{
-"name": "Woolworths Belgian Chocolate Blocks 100g",
-"price": 4.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/confectionery",
-"low": true
-},
-{
-"name": "Nestlé Condensed Milk 395-410g",
-"price": 4.0,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/groceries/canned-and-packet-food",
-"low": true
-},
-{
-"name": "Cadbury Large Chocolate Blocks 315-345g",
-"price": 8.5,
-"unit": "each",
-"was": null,
-"cat": "food-and-beverage/confectionery",
-"low": true
-},
-{
-"name": "Mersey Valley Cheddar 235g",
-"price": 7.5,
-"unit": "each",
-"was": 9.9,
-"cat": "food-and-beverage/groceries/dairy"
-},
-{
-"name": "South Cape Cream Cheese 200g",
-"price": 5.3,
+"name": "Smith’s, Doritos or Red Rock Deli Potato Chips Party Size 290-380g",
+"price": 4.25,
 "unit": "each",
 "was": 6.8,
-"cat": "food-and-beverage/groceries/dairy"
-},
-{
-"name": "Ritz Crackers 217-227g",
-"price": 1.75,
-"unit": "each",
-"was": 3.5,
 "cat": "food-and-beverage/groceries/biscuits-and-snacks"
 },
 {
-"name": "Yumi’s Dips 200g",
-"price": 3.75,
+"name": "Red Rock Deli Dips 135-190g or Obela Garnished Hommus Dips 220g",
+"price": 4.0,
 "unit": "each",
 "was": 5.0,
+"cat": "food-and-beverage/groceries/condiments"
+},
+{
+"name": "Australian Kensington Pride Mangoes",
+"price": 2.5,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
+},
+{
+"name": "Australian Yellow or White Nectarines",
+"price": 3.5,
+"unit": "per kg",
+"was": null,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
+},
+{
+"name": "Australian Croc Eggs Plums",
+"price": 4.9,
+"unit": "per kg",
+"was": null,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
+},
+{
+"name": "Australian Sweetest Batch® Premium Strawberries 300g Punnet",
+"price": 4.5,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
+},
+{
+"name": "Australian Black Seedless Grapes",
+"price": 7.5,
+"unit": "per kg",
+"was": null,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
+},
+{
+"name": "Australian Washed Red Potatoes 2 kg Pack",
+"price": 6.0,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
+},
+{
+"name": "Australian Green Oakleaf, Combo Oakleaf or Baby Cos Lettuce",
+"price": 2.9,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
+},
+{
+"name": "Australian Brown Onions 2 kg Pack",
+"price": 4.5,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
+},
+{
+"name": "Australian Mix-a-Mato® Tomatoes 320g Pack",
+"price": 4.9,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/fruit-and-vegetables"
+},
+{
+"name": "Australian Fresh RSPCA Approved Chicken Drumsticks Pk 10",
+"price": 4.3,
+"unit": "per kg",
+"was": 4.8,
 "cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
-"name": "Meredith Dairy Marinated Goat Cheese 320g",
-"price": 12.0,
+"name": "Tassal Smoked Tassie Salmon 250g",
+"price": 15.0,
 "unit": "each",
-"was": 13.8,
+"was": 19.0,
+"cat": "food-and-beverage/groceries/seafood"
+},
+{
+"name": "Thawed Australian Large Raw Tiger Prawns",
+"price": 20.0,
+"unit": "per kg",
+"was": 26.0,
+"cat": "food-and-beverage/groceries/seafood"
+},
+{
+"name": "Woolworths Tasmanian Fresh Salmon Portions Skin On 280g Pk 2",
+"price": 15.0,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/seafood",
+"low": true
+},
+{
+"name": "Woolworths Australian RSPCA Approved Chicken Roasting Portions Italian Style",
+"price": 6.0,
+"unit": "per kg",
+"was": 8.0,
+"cat": "food-and-beverage/groceries/deli-and-chilled"
+},
+{
+"name": "Australian Fresh RSPCA Approved Chicken Breast Diced 1 kg",
+"price": 13.5,
+"unit": "each",
+"was": 15.5,
+"cat": "food-and-beverage/groceries/meat"
+},
+{
+"name": "D'Orsogna Chorizo",
+"price": 13.0,
+"unit": "per kg",
+"was": 26.0,
+"cat": "food-and-beverage/groceries/meat"
+},
+{
+"name": "D'Orsogna Streaky Bacon 750g",
+"price": 17.6,
+"unit": "each",
+"was": 22.0,
 "cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
@@ -990,123 +291,825 @@
 "deal": "2 for $6.50"
 },
 {
-"name": "Mon Deli Sliced Varieties 80-100g",
+"name": "Croissant Pk 4",
+"price": 3.65,
+"unit": "each",
+"was": 4.15,
+"cat": "food-and-beverage/groceries/bakery"
+},
+{
+"name": "Hans Middle Bacon Rashers",
+"price": 13.0,
+"unit": "per kg",
+"was": 19.0,
+"cat": "food-and-beverage/groceries/deli-and-chilled"
+},
+{
+"name": "Woolworths Hot Cross Bun Varieties Pk 6-9",
+"price": 4.5,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/bakery"
+},
+{
+"name": "MonDeli Sliced Varieties 80-100g",
 "price": 6.0,
 "unit": "each",
 "was": 7.5,
 "cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
-"name": "Woolworths Australian Mad Mex Chilli & Lime Hot Roast Chicken with RSPCA Approved Chicken",
-"price": 14.5,
+"name": "Brioche Gourmet Burger Bun Varieties 250g Pk 4",
+"price": 5.95,
 "unit": "each",
-"was": null,
+"was": 6.5,
+"cat": "food-and-beverage/groceries/bakery"
+},
+{
+"name": "D’Orsogna Honey Ham – Sliced or Shaved",
+"price": 23.0,
+"unit": "per kg",
+"was": 28.0,
 "cat": "food-and-beverage/groceries/deli-and-chilled"
 },
 {
-"name": "Tassal Smoked Salmon 150g",
-"price": 13.0,
+"name": "Cacao Macarons Pk 24",
+"price": 19.0,
 "unit": "each",
-"was": 15.0,
-"cat": "food-and-beverage/groceries/deli-and-chilled"
+"was": 21.0,
+"cat": "food-and-beverage/groceries/bakery"
 },
 {
-"name": "Obela Classic Hommus Dip 1 kg",
-"price": 7.5,
+"name": "Benissimo Cannoli Vanilla & Chocolate Pk 6",
+"price": 12.0,
 "unit": "each",
-"was": 8.0,
-"cat": "food-and-beverage/groceries/condiments"
+"was": 13.0,
+"cat": "food-and-beverage/groceries/bakery"
 },
 {
-"name": "Ho Mai Spring Roll or Entertainer Pack 750g",
+"name": "Woolworths Free From Gluten Chocolate Mudcake 600g",
+"price": 9.0,
+"unit": "each",
+"was": 10.0,
+"cat": "food-and-beverage/groceries/bakery"
+},
+{
+"name": "Golden Pikelets 200g",
+"price": 3.2,
+"unit": "each",
+"was": 4.7,
+"cat": "food-and-beverage/groceries/bakery"
+},
+{
+"name": "Golden Crumpet Squares Pk 6",
+"price": 3.8,
+"unit": "each",
+"was": 5.4,
+"cat": "food-and-beverage/groceries/bakery"
+},
+{
+"name": "Woolworths Biscoff Cheesecake 900g",
+"price": 21.0,
+"unit": "each",
+"was": 23.0,
+"cat": "food-and-beverage/groceries/desserts"
+},
+{
+"name": "Woolworths Large White Wraps 560g Pk 8",
 "price": 4.0,
 "unit": "each",
-"was": 8.0,
-"cat": "food-and-beverage/groceries/canned-and-packet-food"
+"was": null,
+"cat": "food-and-beverage/groceries/bakery",
+"low": true
 },
 {
-"name": "McCain Beer Batter or Pubstyle Chips 750g",
-"price": 5.0,
+"name": "Crusty Baguette Varieties",
+"price": 1.9,
 "unit": "each",
-"was": 6.3,
+"was": null,
+"cat": "food-and-beverage/groceries/bakery",
+"low": true
+},
+{
+"name": "Woolworths Vanilla or Chocolate Mudcake Slice Varieties Pk 24",
+"price": 14.0,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/bakery",
+"low": true
+},
+{
+"name": "Woolworths Mini Chocolate Cupcakes Pk 12",
+"price": 8.2,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/bakery",
+"low": true
+},
+{
+"name": "Little Entertainers Varieties 80g",
+"price": 4.3,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/dairy",
+"deal": "3 for $12.90"
+},
+{
+"name": "Dare Iced Coffee 750ml",
+"price": 4.4,
+"unit": "each",
+"was": 5.5,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Pauls Plus+ Protein Low Fat Milk 400ml",
+"price": 2.9,
+"unit": "each",
+"was": 4.5,
+"cat": "food-and-beverage/groceries/dairy"
+},
+{
+"name": "Tamar Valley Greek Yoghurt 1 kg",
+"price": 6.5,
+"unit": "each",
+"was": 8.3,
+"cat": "food-and-beverage/groceries/dairy"
+},
+{
+"name": "Gippsland Dairy Twist Yoghurt 700g",
+"price": 6.5,
+"unit": "each",
+"was": 8.2,
+"cat": "food-and-beverage/groceries/dairy"
+},
+{
+"name": "Flora ProActiv 500g",
+"price": 7.5,
+"unit": "each",
+"was": 10.0,
+"cat": "food-and-beverage/groceries/jams-and-spreads"
+},
+{
+"name": "Kraft Singles 432g",
+"price": 7.6,
+"unit": "each",
+"was": 9.6,
+"cat": "food-and-beverage/groceries/deli-and-chilled"
+},
+{
+"name": "Thomas Dux Brie or Camembert 125g",
+"price": 2.7,
+"unit": "each",
+"was": 3.0,
+"cat": "food-and-beverage/groceries/dairy"
+},
+{
+"name": "Daily Juice Orange Pulp Free 2 Litre",
+"price": 5.95,
+"unit": "each",
+"was": 7.8,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Streets Cornetto Ice Cream Cones 440-460ml Pk 4",
+"price": 4.5,
+"unit": "each",
+"was": 9.0,
 "cat": "food-and-beverage/groceries/frozen-food"
 },
 {
-"name": "Just Caught Fish Portions 450g",
+"name": "Lotus Biscoff, Oreo or KitKat Multipacks 320-475ml Pk 4",
+"price": 7.9,
+"unit": "each",
+"was": 11.5,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Peters Maxibon 560ml Pk 4",
+"price": 7.9,
+"unit": "each",
+"was": 11.5,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Streets Magnum or Magnum Minis 360-400ml Pk 4-6",
+"price": 7.9,
+"unit": "each",
+"was": 12.0,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Streets Golden Gaytime 400ml Pk 4",
+"price": 5.5,
+"unit": "each",
+"was": 11.0,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Streets Cyclone or Calippo 525-680ml Pk 5-10",
+"price": 6.9,
+"unit": "each",
+"was": 9.0,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Peters Lifesavers Icy Poles 530ml Pk 8",
+"price": 6.0,
+"unit": "each",
+"was": 9.0,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Proud & Punch Sticks 420-450ml Pk 6",
+"price": 5.9,
+"unit": "each",
+"was": 8.5,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Much Moore Ice Cream Tub 2 Litre",
+"price": 7.8,
+"unit": "each",
+"was": 11.0,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Mrs Mac’s Pies 700-760g Pk 4",
+"price": 7.9,
+"unit": "each",
+"was": 10.8,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Chiko Original Roll 650g Pk 4",
+"price": 6.0,
+"unit": "each",
+"was": 8.0,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Mr Chen’s Yum Cha Varieties 240-300g",
+"price": 5.0,
+"unit": "each",
+"was": 8.5,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Fro Pro Chicken Burgers or Tenders 300g",
+"price": 10.0,
+"unit": "each",
+"was": 12.95,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Tegel Take Outs Burgers 600g",
+"price": 12.0,
+"unit": "each",
+"was": 14.0,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Birds Eye Oven Bake Fish 425g",
 "price": 6.5,
 "unit": "each",
 "was": 13.0,
 "cat": "food-and-beverage/groceries/frozen-food"
 },
 {
-"name": "Just Caught Snacking Varieties 600g-1 kg",
+"name": "Dr. Oetker Ristorante Pizza 310-390g",
+"price": 7.0,
+"unit": "each",
+"was": 9.5,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Bibigo Korean Style Fried Chicken 350g",
+"price": 13.0,
+"unit": "each",
+"was": 15.0,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Ingham’s Chicken Varieties 1.5 kg",
+"price": 15.0,
+"unit": "each",
+"was": 16.5,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Streets Paddle Pop 544ml Pk 8",
+"price": 5.0,
+"unit": "each",
+"was": 10.0,
+"cat": "food-and-beverage/groceries/frozen-food"
+},
+{
+"name": "Darrell Lea Liquorice Twists, Batch 37 or All Sorts 260-280g",
+"price": 2.75,
+"unit": "each",
+"was": 5.5,
+"cat": "food-and-beverage/confectionery"
+},
+{
+"name": "Arnott’s Tim Tam Deluxe Chocolate Biscuits 175g",
+"price": 3.25,
+"unit": "each",
+"was": 6.5,
+"cat": "food-and-beverage/groceries/biscuits-and-snacks"
+},
+{
+"name": "Moccona Coffee Sachets Pk 10",
+"price": 3.95,
+"unit": "each",
+"was": 7.9,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Twinings Tea Bags Pk 80-100",
+"price": 6.75,
+"unit": "each",
+"was": 13.5,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Frankly, Chocolate Blocks 160g",
+"price": 4.0,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/confectionery",
+"low": true
+},
+{
+"name": "Allen’s Party Pack Lolly Bags 1 kg",
 "price": 14.0,
 "unit": "each",
-"was": 28.0,
-"cat": "food-and-beverage/groceries/frozen-food"
+"was": null,
+"cat": "food-and-beverage/confectionery",
+"low": true
 },
 {
-"name": "Marathon Dim Sims 1.5 kg",
-"price": 11.5,
+"name": "Coca-Cola, Sprite or Fanta Soft Drink Varieties 6 x 250ml",
+"price": 6.6,
+"unit": "each",
+"was": 11.0,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Monster Energy Drink 4 x 500ml",
+"price": 10.5,
+"unit": "each",
+"was": 17.5,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Remedy Ginger Beer 4 x 250ml",
+"price": 5.7,
+"unit": "each",
+"was": 9.5,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Pepsi Max, Mountain Dew, Solo Zero Sugar or Sunkist Zero Sugar Soft Drink Varieties 24 x 375ml",
+"price": 23.0,
+"unit": "each",
+"was": 39.5,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Arnott’s TeeVee Snacks Chocolate Biscuits 175g",
+"price": 3.3,
+"unit": "each",
+"was": 5.5,
+"cat": "food-and-beverage/groceries/biscuits-and-snacks"
+},
+{
+"name": "Moccona Classic Freeze Dried Coffee 200g",
+"price": 14.0,
+"unit": "each",
+"was": 23.6,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Smith’s Thinly Cut Potato Chips 175g",
+"price": 2.5,
+"unit": "each",
+"was": 3.0,
+"cat": "food-and-beverage/groceries/biscuits-and-snacks"
+},
+{
+"name": "Kettle Potato Chips 165g",
+"price": 3.6,
+"unit": "each",
+"was": 6.0,
+"cat": "food-and-beverage/groceries/biscuits-and-snacks"
+},
+{
+"name": "Kirks Soft Drink Varieties 1.25 Litre",
+"price": 1.8,
+"unit": "each",
+"was": 3.0,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Mount Franklin Lightly Sparkling Water Varieties 1.25 Litre",
+"price": 2.0,
+"unit": "each",
+"was": 3.35,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "V Energy Drink 4 x 500ml",
+"price": 10.0,
+"unit": "each",
+"was": 17.0,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Schweppes Infused Mineral Water 10 x 375ml",
+"price": 10.0,
+"unit": "each",
+"was": 20.0,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "Coca-Cola Classic, Zero Sugar or Diet Soft Drink Varieties 30 x 375ml",
+"price": 32.0,
+"unit": "each",
+"was": 40.0,
+"cat": "food-and-beverage/groceries/drinks"
+},
+{
+"name": "John West Tuna 95g",
+"price": 1.45,
+"unit": "each",
+"was": 2.9,
+"cat": "food-and-beverage/groceries/canned-and-packet-food"
+},
+{
+"name": "SunRice Indian Grown Basmati Rice Classic 5 kg",
+"price": 17.5,
+"unit": "each",
+"was": 35.0,
+"cat": "food-and-beverage/groceries/canned-and-packet-food"
+},
+{
+"name": "Mingle Recipe Base 30-40g",
+"price": 1.95,
+"unit": "each",
+"was": 2.6,
+"cat": "food-and-beverage/groceries/cooking-seasoning-and-gravy"
+},
+{
+"name": "Heinz Seriously Good Aioli or Mayonnaise 500ml",
+"price": 5.2,
+"unit": "each",
+"was": 7.4,
+"cat": "food-and-beverage/groceries/condiments"
+},
+{
+"name": "La Gina Olive Oil 1 Litre",
+"price": 13.0,
+"unit": "each",
+"was": 26.0,
+"cat": "food-and-beverage/groceries/cooking-seasoning-and-gravy"
+},
+{
+"name": "Continental Pasta Side Dish 80g",
+"price": 1.5,
+"unit": "each",
+"was": 3.0,
+"cat": "food-and-beverage/groceries/canned-and-packet-food"
+},
+{
+"name": "Moro Olive Oil & Extra Virgin Olive Oil 4 Litre",
+"price": 45.0,
+"unit": "each",
+"was": 65.0,
+"cat": "food-and-beverage/groceries/cooking-seasoning-and-gravy"
+},
+{
+"name": "MasterFoods Tomato or Barbecue Sauce 250ml",
+"price": 2.2,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/condiments",
+"low": true
+},
+{
+"name": "Woolworths Secret Burger Sauce 320g",
+"price": 2.95,
+"unit": "each",
+"was": null,
+"cat": "food-and-beverage/groceries/condiments",
+"low": true
+},
+{
+"name": "The Man or Lady Bar 50g",
+"price": 2.25,
+"unit": "each",
+"was": 4.5,
+"cat": "food-and-beverage/groceries/health-foods"
+},
+{
+"name": "Famous Nutrition Protein + Creatine Bar 60g",
+"price": 2.45,
+"unit": "each",
+"was": 4.9,
+"cat": "food-and-beverage/groceries/health-foods"
+},
+{
+"name": "Famous Nutrition Creatine 300g",
+"price": 19.0,
+"unit": "each",
+"was": 38.0,
+"cat": "food-and-beverage/groceries/health-foods"
+},
+{
+"name": "Swisse Ultiboost Vitamin D 1000IU Capsules Pk 400",
+"price": 19.75,
+"unit": "each",
+"was": 39.5,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Swisse Ultiboost Magnesium Glycinate Tablets Pk 120",
+"price": 24.75,
+"unit": "each",
+"was": 49.5,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Swisse Ultiboost Odourless Super Strength Wild Fish Oil Capsules Pk 200",
+"price": 27.5,
+"unit": "each",
+"was": 55.0,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Swisse Ultiboost Calm + Sleep Gummies Pk 60",
+"price": 14.75,
+"unit": "each",
+"was": 29.5,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Swisse Ultiboost Liver Detox Tablets Pk 120",
+"price": 23.0,
+"unit": "each",
+"was": 46.0,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Swisse Ultivite Women’s or Men’s Multivitamin Tablets Pk 100",
+"price": 29.75,
+"unit": "each",
+"was": 59.5,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Bonds Baby Zip Wondersuit Pk 1 – Assorted",
+"price": 13.0,
+"unit": "each",
+"was": 26.0,
+"cat": "food-and-beverage/groceries/baby"
+},
+{
+"name": "NEW Huggies Ultra Dry Nappy Pants Pk 22-36",
+"price": 13.0,
+"unit": "each",
+"was": 22.0,
+"cat": "food-and-beverage/groceries/toiletries"
+},
+{
+"name": "Bunjie Probiotic Baby Wipes Pk 480",
+"price": 18.5,
+"unit": "each",
+"was": 37.0,
+"cat": "food-and-beverage/groceries/baby"
+},
+{
+"name": "Voost Hydrate Electrolyte Effervescent Tablets Pk 20",
+"price": 6.0,
+"unit": "each",
+"was": 12.0,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Gillette Fusion5 Razor Blades Cartridges Pk 8",
+"price": 40.25,
+"unit": "each",
+"was": 57.5,
+"cat": "food-and-beverage/groceries/toiletries"
+},
+{
+"name": "Panadol Rapid 500mg Paracetamol Caplets Pk 16* – Limit 2 Per Customer",
+"price": 4.8,
+"unit": "each",
+"was": 6.0,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Nurofen Zavance Liquid Capsules Pk 20",
+"price": 7.6,
+"unit": "each",
+"was": 9.5,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Gaviscon Dual Action Heartburn & Indigestion Chewable Tablets Pk 48",
+"price": 18.8,
+"unit": "each",
+"was": 23.5,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Metamucil Fibre Gummies Pk 120",
+"price": 38.5,
+"unit": "each",
+"was": 55.0,
+"cat": "food-and-beverage/groceries/health-and-wellbeing"
+},
+{
+"name": "Rexona Advanced 72H Roll On Deodorant 50ml",
+"price": 2.75,
+"unit": "each",
+"was": 5.5,
+"cat": "food-and-beverage/groceries/beauty"
+},
+{
+"name": "Rexona Clinical 96H Antiperspirant Deodorant 180ml",
+"price": 7.0,
+"unit": "each",
+"was": 14.0,
+"cat": "food-and-beverage/groceries/beauty"
+},
+{
+"name": "Rexona Clinical 96H Antiperspirant Deodorant 45ml",
+"price": 8.0,
+"unit": "each",
+"was": 16.0,
+"cat": "food-and-beverage/groceries/beauty"
+},
+{
+"name": "Head & Shoulders Plus Anti Dandruff Shampoo 345ml",
+"price": 8.0,
+"unit": "each",
+"was": 16.0,
+"cat": "food-and-beverage/groceries/toiletries"
+},
+{
+"name": "Herbal Essences Shampoo or Conditioner 600ml",
+"price": 8.75,
+"unit": "each",
+"was": 17.5,
+"cat": "food-and-beverage/groceries/toiletries"
+},
+{
+"name": "Pantene Miracles Shampoo or Conditioner 350-375ml",
+"price": 6.5,
 "unit": "each",
 "was": 13.0,
-"cat": "food-and-beverage/groceries/frozen-food"
+"cat": "food-and-beverage/groceries/toiletries"
 },
 {
-"name": "Patties Mini Mix Party Pies or Sausage Rolls 1 kg Pk 40",
-"price": 13.3,
+"name": "Oral-B Vitality Pro Deeper Clean Rechargeable Toothbrush Pk 1",
+"price": 34.5,
 "unit": "each",
-"was": 14.9,
-"cat": "food-and-beverage/groceries/frozen-food"
+"was": 69.0,
+"cat": "food-and-beverage/groceries/toiletries"
 },
 {
-"name": "Borg’s Pastizzis Spinach & Ricotta 625g",
-"price": 6.9,
+"name": "Olay Regenerist Super Collagen Peptides Soft Moisturiser 45g",
+"price": 35.0,
 "unit": "each",
-"was": 7.5,
-"cat": "food-and-beverage/groceries/frozen-food"
+"was": 70.0,
+"cat": "food-and-beverage/groceries/beauty"
 },
 {
-"name": "Ingham’s Frozen Turkey Roast Traditional Roast 1 kg",
-"price": 16.0,
+"name": "Dettol Antibacterial Liquid Hand Wash Pump 250ml",
+"price": 2.0,
 "unit": "each",
-"was": 19.5,
-"cat": "food-and-beverage/groceries/frozen-food"
+"was": 4.0,
+"cat": "food-and-beverage/groceries/toiletries"
 },
 {
-"name": "amaysim $30 Starter Pack",
-"price": 11.0,
+"name": "Dettol Antibacterial Hand Wash Refill 950ml",
+"price": 5.5,
+"unit": "each",
+"was": 11.0,
+"cat": "food-and-beverage/groceries/toiletries"
+},
+{
+"name": "Dettol Profresh Shower Gel 950ml",
+"price": 7.5,
+"unit": "each",
+"was": 15.0,
+"cat": "food-and-beverage/groceries/toiletries"
+},
+{
+"name": "Viva White Paper Towel Pk 3",
+"price": 3.0,
+"unit": "each",
+"was": 5.0,
+"cat": "food-and-beverage/groceries/papergoods-wraps-and-bags"
+},
+{
+"name": "Morning Fresh Dishwashing Liquid 900ml",
+"price": 5.0,
+"unit": "each",
+"was": 10.0,
+"cat": "food-and-beverage/groceries/household-cleaning"
+},
+{
+"name": "Kleenex Complete Clean Toilet Tissue Pk 9",
+"price": 4.5,
+"unit": "each",
+"was": 9.0,
+"cat": "food-and-beverage/groceries/toiletries"
+},
+{
+"name": "Comfort Laundry Fabric Conditioner 800ml",
+"price": 5.0,
+"unit": "each",
+"was": 10.0,
+"cat": "food-and-beverage/groceries/household-cleaning"
+},
+{
+"name": "Bref Power Active or Spa Moments Toilet Rim Block Pk 2 x 50g",
+"price": 5.5,
+"unit": "each",
+"was": 11.0,
+"cat": "food-and-beverage/groceries/household-cleaning"
+},
+{
+"name": "Finish Ultimate Dishwasher Tablets Pk 56",
+"price": 29.0,
+"unit": "each",
+"was": 58.0,
+"cat": "food-and-beverage/groceries/household-cleaning"
+},
+{
+"name": "OMO Active or Sensitive Laundry Liquid 2 Litre, Powder 2 kg or Capsules Pk 28",
+"price": 15.0,
 "unit": "each",
 "was": 30.0,
-"cat": "food-and-beverage/groceries/stationery-and-media"
+"cat": "food-and-beverage/groceries/household-cleaning"
 },
 {
-"name": "Boost $39 Starter Pack",
-"price": 12.0,
+"name": "OMO Ultimate Laundry Liquid 2 Litre, Powder 2 kg or Capsules Pk 28",
+"price": 18.0,
 "unit": "each",
-"was": 39.0,
-"cat": "food-and-beverage/groceries/stationery-and-media"
+"was": 36.0,
+"cat": "food-and-beverage/groceries/household-cleaning"
 },
 {
-"name": "Telstra $54 Starter Pack",
-"price": 30.0,
+"name": "Poppers Pk 25",
+"price": 3.85,
 "unit": "each",
-"was": 54.0,
-"cat": "food-and-beverage/groceries/stationery-and-media"
+"was": 5.5,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
 },
 {
-"name": "Optus X-Plus 2",
-"price": 129.0,
+"name": "New Years Eve Gold 2027 Headband",
+"price": 4.2,
 "unit": "each",
-"was": 149.0,
-"cat": "food-and-beverage/groceries/stationery-and-media"
+"was": 6.0,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
 },
 {
-"name": "Telstra Samsung A16 4G",
-"price": 199.0,
+"name": "New Years Eve Rainbow Cheers Headband",
+"price": 4.2,
 "unit": "each",
-"was": 279.0,
-"cat": "food-and-beverage/groceries/stationery-and-media"
+"was": 6.0,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
+},
+{
+"name": "New Years Eve Black Square Glasses",
+"price": 4.2,
+"unit": "each",
+"was": 6.0,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
+},
+{
+"name": "New Years Eve Gold Square Glasses",
+"price": 4.2,
+"unit": "each",
+"was": 6.0,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
+},
+{
+"name": "Happy New Year Balloons Pk 12",
+"price": 4.2,
+"unit": "each",
+"was": 6.0,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
+},
+{
+"name": "Popper Rainbow 30cm Gold",
+"price": 4.2,
+"unit": "each",
+"was": 6.0,
+"cat": "food-and-beverage/groceries/home-and-outdoor"
 }
 ]
 }
